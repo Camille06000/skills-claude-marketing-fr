@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1326"/><stop offset="1" stop-color="#101C38"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5B8CFF"/><stop offset="1" stop-color="#FF6B5E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.3" r="0.6">
+      <stop offset="0" stop-color="#2B4BA8" stop-opacity="0.55"/><stop offset="1" stop-color="#2B4BA8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#glow)"/>
+
+  <!-- liseré tricolore -->
+  <rect x="96" y="96" width="34" height="6" rx="3" fill="#3B6BFF"/>
+  <rect x="134" y="96" width="34" height="6" rx="3" fill="#F4F6FB"/>
+  <rect x="172" y="96" width="34" height="6" rx="3" fill="#FF5A4E"/>
+  <text x="224" y="105" font-family="Inter" font-weight="600" font-size="20" fill="#8FA3CF" letter-spacing="2">VERSION FRANÇAISE · LICENCE MIT</text>
+
+  <text x="96" y="232" font-family="Inter" font-weight="800" font-size="84" fill="#F4F6FB" letter-spacing="-2">Skills Claude</text>
+  <text x="96" y="326" font-family="Inter" font-weight="800" font-size="84" fill="url(#acc)" letter-spacing="-2">pour le marketing</text>
+  <text x="96" y="388" font-family="Inter" font-weight="500" font-size="28" fill="#AEBCDD">Des savoir-faire prêts à l'emploi,</text>
+  <text x="96" y="424" font-family="Inter" font-weight="500" font-size="28" fill="#AEBCDD">pour Claude Code et les agents IA.</text>
+
+  <g transform="translate(96,478)"><rect width="61" height="44" rx="22" fill="#16233F" stroke="#2C3E66"/><text x="30" y="29" text-anchor="middle" font-family="Inter" font-weight="600" font-size="19" fill="#C9D6F2">SEO</text></g><g transform="translate(171,478)"><rect width="246" height="44" rx="22" fill="#16233F" stroke="#2C3E66"/><text x="123" y="29" text-anchor="middle" font-family="Inter" font-weight="600" font-size="19" fill="#C9D6F2">Données structurées</text></g><g transform="translate(431,478)"><rect width="142" height="44" rx="22" fill="#16233F" stroke="#2C3E66"/><text x="71" y="29" text-anchor="middle" font-family="Inter" font-weight="600" font-size="19" fill="#C9D6F2">Conversion</text></g><g transform="translate(587,478)"><rect width="130" height="44" rx="22" fill="#16233F" stroke="#2C3E66"/><text x="65" y="29" text-anchor="middle" font-family="Inter" font-weight="600" font-size="19" fill="#C9D6F2">Publicité</text></g><g transform="translate(732,478)"><rect width="154" height="44" rx="22" fill="#16233F" stroke="#2C3E66"/><text x="77" y="29" text-anchor="middle" font-family="Inter" font-weight="600" font-size="19" fill="#C9D6F2">Copywriting</text></g><g transform="translate(899,478)"><rect width="72" height="44" rx="22" fill="#16233F" stroke="#2C3E66"/><text x="36" y="29" text-anchor="middle" font-family="Inter" font-weight="600" font-size="19" fill="#C9D6F2">RGPD</text></g>
+
+  <text x="96" y="584" font-family="DejaVu Sans Mono" font-size="22" fill="#6F83B3">skills-claude-marketing-fr</text>
+
+  <!-- carte décorative : une demande, un skill -->
+  <g transform="translate(872,150)">
+    <rect width="312" height="236" rx="18" fill="#0E182F" stroke="#27375E"/>
+    <circle cx="26" cy="26" r="6" fill="#FF5A4E"/><circle cx="46" cy="26" r="6" fill="#F5C04A"/><circle cx="66" cy="26" r="6" fill="#4CCB7A"/>
+    <text x="24" y="78" font-family="DejaVu Sans Mono" font-size="17" fill="#6F83B3">&gt; pourquoi ma page</text>
+    <text x="24" y="102" font-family="DejaVu Sans Mono" font-size="17" fill="#6F83B3">  ne convertit pas ?</text>
+    <rect x="24" y="124" width="78" height="30" rx="15" fill="#1D3A8A"/>
+    <text x="63" y="145" text-anchor="middle" font-family="Inter" font-weight="700" font-size="16" fill="#DCE6FF">cro</text>
+    <rect x="24" y="172" width="250" height="10" rx="5" fill="#27375E"/>
+    <rect x="24" y="192" width="206" height="10" rx="5" fill="#27375E"/>
+    <rect x="24" y="212" width="160" height="10" rx="5" fill="#27375E"/>
+  </g>
+</svg>
